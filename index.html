@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watermelon UI — 18+ Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 18+ Age Verification Gate -->
+  <div id="age-gate" class="modal">
+    <div class="modal-box watermelon-border">
+      <div class="melon-badge">18+ ONLY</div>
+      <h1>Welcome to <span>Watermelon</span></h1>
+      <p>This platform contains age-restricted content. Please confirm your age to explore the UI.</p>
+      <div class="btn-group">
+        <button id="enter-btn" class="btn-melon">I am 18+ (Enter)</button>
+        <button id="exit-btn" class="btn-rind">Leave</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App UI -->
+  <div id="app" hidden>
+    <!-- Top Navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <span class="dot-green"></span>
+        WATER<span class="text-pink">MELON</span>
+      </div>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search titles or tags..." />
+      </div>
+      <nav class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#categories">Categories</a>
+      </nav>
+    </header>
+
+    <!-- Hero Banner Placeholder -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="tag-green">FEATURED SHOWCASE</span>
+        <h2>Fresh &amp; Bold Watermelon UI</h2>
+        <p>Clean dark rind theme with juicy coral-red accents. Replace these placeholders with your own media later.</p>
+        <button class="btn-melon" onclick="openPreview('Featured Showcase', 'This is a placeholder preview modal.')">Preview Layout</button>
+      </div>
+    </section>
+
+    <!-- Category Filter Pills -->
+    <section id="categories" class="container">
+      <div class="filter-bar">
+        <button class="pill active" data-cat="all">All</button>
+        <button class="pill" data-cat="featured">Featured</button>
+        <button class="pill" data-cat="new">New Releases</button>
+        <button class="pill" data-cat="popular">Popular</button>
+      </div>
+
+      <!-- Content Cards Grid -->
+      <div id="trending" class="grid">
+        <article class="card" data-category="featured">
+          <div class="thumb">
+            <span class="badge-time">12:45</span>
+            <div class="placeholder-art">MEDIA SLOT 01</div>
+          </div>
+          <div class="card-body">
+            <span class="cat-label">Featured</span>
+            <h3>Placeholder Title One</h3>
+            <p>Short description text goes here.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="new">
+          <div class="thumb">
+            <span class="badge-time">08:20</span>
+            <div class="placeholder-art">MEDIA SLOT 02</div>
+          </div>
+          <div class="card-body">
+            <span class="cat-label">New</span>
+            <h3>Placeholder Title Two</h3>
+            <p>Short description text goes here.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="popular">
+          <div class="thumb">
+            <span class="badge-time">15:10</span>
+            <div class="placeholder-art">MEDIA SLOT 03</div>
+          </div>
+          <div class="card-body">
+            <span class="cat-label">Popular</span>
+            <h3>Placeholder Title Three</h3>
+            <p>Short description text goes here.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="featured">
+          <div class="thumb">
+            <span class="badge-time">10:05</span>
+            <div class="placeholder-art">MEDIA SLOT 04</div>
+          </div>
+          <div class="card-body">
+            <span class="cat-label">Featured</span>
+            <h3>Placeholder Title Four</h3>
+            <p>Short description text goes here.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="new">
+          <div class="thumb">
+            <span class="badge-time">19:30</span>
+            <div class="placeholder-art">MEDIA SLOT 05</div>
+          </div>
+          <div class="card-body">
+            <span class="cat-label">New</span>
+            <h3>Placeholder Title Five</h3>
+            <p>Short description text goes here.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="popular">
+          <div class="thumb">
+            <span class="badge-time">06:50</span>
+            <div class="placeholder-art">MEDIA SLOT 06</div>
+          </div>
+          <div class="card-body">
+            <span class="cat-label">Popular</span>
+            <h3>Placeholder Title Six</h3>
+            <p>Short description text goes here.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 WATERMELON UI. All creators &amp; models are 18+.</p>
+      <div class="footer-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">2257 Statement</a>
+        <a href="#">DMCA</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Card Preview Modal -->
+  <div id="preview-modal" class="modal" hidden>
+    <div class="modal-box">
+      <h2 id="preview-title">Preview</h2>
+      <div class="player-placeholder">PLAYER / CONTENT PLACEHOLDER</div>
+      <p id="preview-desc">Details go here.</p>
+      <button class="btn-rind" onclick="closePreview()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

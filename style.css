@@ -1,0 +1,340 @@
+:root {
+  --bg-dark: #0b120e;       /* Deep Watermelon Rind Dark */
+  --surface: #131f18;       /* Card & Navbar Surface */
+  --border: #1f3327;        /* Rind Border */
+  --melon-pink: #ff3b5c;    /* Juicy Watermelon Red/Pink */
+  --melon-hover: #ff1e44;
+  --rind-green: #2ecc71;    /* Fresh Green Accent */
+  --text-main: #f4f7f5;
+  --text-muted: #94a89b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 10, 7, 0.94);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 100;
+}
+
+.modal[hidden], #app[hidden] {
+  display: none;
+}
+
+.modal-box {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 2rem;
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+.watermelon-border {
+  border-top: 4px solid var(--melon-pink);
+  border-bottom: 4px solid var(--rind-green);
+}
+
+.melon-badge {
+  display: inline-block;
+  background: rgba(255, 59, 92, 0.15);
+  color: var(--melon-pink);
+  border: 1px solid var(--melon-pink);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+}
+
+.modal-box h1 span {
+  color: var(--melon-pink);
+}
+
+.modal-box p {
+  color: var(--text-muted);
+  margin: 0.75rem 0 1.5rem;
+}
+
+.btn-group {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+button {
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-melon {
+  background: var(--melon-pink);
+  color: #fff;
+}
+
+.btn-melon:hover {
+  background: var(--melon-hover);
+  transform: translateY(-1px);
+}
+
+.btn-rind {
+  background: var(--border);
+  color: var(--text-main);
+}
+
+.btn-rind:hover {
+  background: #2b4736;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--surface);
+  border-bottom: 2px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dot-green {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--rind-green);
+  display: inline-block;
+}
+
+.text-pink {
+  color: var(--melon-pink);
+}
+
+.search-box input {
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  width: 260px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: var(--rind-green);
+}
+
+.nav-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-left: 1.25rem;
+  font-weight: 500;
+}
+
+.nav-links a.active, .nav-links a:hover {
+  color: var(--rind-green);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #16291e 0%, #2a1219 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 3.5rem 2rem;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.tag-green {
+  background: rgba(46, 204, 113, 0.15);
+  color: var(--rind-green);
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: bold;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin: 0.75rem 0;
+}
+
+.hero p {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Container & Pills */
+.container {
+  max-width: 1180px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.pill {
+  background: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+}
+
+.pill.active, .pill:hover {
+  background: var(--melon-pink);
+  color: #fff;
+  border-color: var(--melon-pink);
+}
+
+/* Grid & Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--melon-pink);
+}
+
+.thumb {
+  height: 175px;
+  background: linear-gradient(145deg, #1b2e23, #111c16);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-art {
+  color: var(--text-muted);
+  font-weight: bold;
+  letter-spacing: 1px;
+  border: 1px dashed var(--border);
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+}
+
+.badge-time {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.8);
+  color: var(--rind-green);
+  font-size: 0.78rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.cat-label {
+  color: var(--melon-pink);
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card-body h3 {
+  margin: 0.3rem 0;
+  font-size: 1.1rem;
+}
+
+.card-body p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.player-placeholder {
+  height: 180px;
+  background: var(--bg-dark);
+  border: 1px dashed var(--rind-green);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--rind-green);
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  margin-top: 4rem;
+  padding: 2rem;
+  text-align: center;
+  border-top: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  margin-top: 0.6rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.footer-links a {
+  color: var(--rind-green);
+  text-decoration: none;
+}
